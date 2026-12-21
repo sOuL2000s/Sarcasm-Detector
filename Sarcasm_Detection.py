@@ -28,7 +28,7 @@ def train_model(training_features, training_labels, model, path):
 	line = 0
 	test = [] 
 	testing_features = []
-	with open('reddit_test.csv', 'rt') as csvfile:
+	with open('reddit_test.csv', 'rt', encoding='cp1252', errors='replace') as csvfile:
 		reader = csv.DictReader(csvfile)
 		for row in reader:
 			line = line + 1
